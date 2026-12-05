@@ -2,49 +2,44 @@
 
 ## Introduction
 
-This repository contains coursework and practical assignments related to Artificial Intelligence (AI), covering intelligent agents, search algorithms, constraint satisfaction, and applied AI problem-solving.
+This repository contains academic assignments and practical implementations related to Artificial Intelligence (AI), covering intelligent agents, search algorithms, constraint satisfaction, and autonomous systems.
 
 ## Assignment Overview
 
 ### 1. Simple Reflex Agent
-[View Assignment](./simple_reflex_agent/)
+[View Assignment](./Assignment1/)
 
-Explores the behavior of a simple reflex agent that selects actions based on its current percept and predefined condition–action rules.
+Demonstrates the working of a simple reflex agent that selects actions based on current percepts and predefined condition–action rules.
 
 ### 2. Uninformed Search
-[View Assignment](./uninformed_search/)
+[View Assignment](./Assignment2/)
 
-Covers search strategies that explore a state space without using heuristic information about the goal.
+Explores search algorithms that navigate a state space without using heuristic information about the goal.
 
 ### 3. Informed Search
-[View Assignment](./informed_search/)
+[View Assignment](./Assignment3/)
 
-Explores heuristic-based search strategies that use estimated information about the goal to guide state-space exploration efficiently.
+Explores heuristic-based search techniques that use estimated information to efficiently reach the goal state.
 
 ### 4. Dijkstra's Algorithm
 [View Assignment](./dijkstra/)
 
-Focuses on finding the shortest paths in weighted graphs with non-negative edge weights. It demonstrates a fundamental technique used in path planning and graph search.
+Demonstrates shortest-path computation in weighted graphs with non-negative edge weights, applicable to routing and path planning.
 
 ### 5. AC-3 Algorithm
-[View Assignment](./ac3/)
+[View Assignment](./Assignment4/)
 
-Covers the Arc Consistency Algorithm (AC-3), which reduces variable domains by enforcing consistency between constraints in Constraint Satisfaction Problems (CSPs).
+Explores the Arc Consistency Algorithm (AC-3) for reducing variable domains and solving Constraint Satisfaction Problems (CSPs).
 
 ### 6. Assignment 5
 [View Assignment](./assignment_5/)
 
-Contains additional Artificial Intelligence coursework, practical exercises, and supporting assignment files.
+Contains additional coursework and practical exercises related to Artificial Intelligence concepts and problem-solving.
 
 ### 7. Unmanned Ground Vehicle (UGV)
 [View Assignment](./UGV/)
 
 Explores the application of Artificial Intelligence in unmanned ground vehicles and autonomous systems.
-
-### 8. Sleep Score
-[View Assignment](./sleep_score/)
-
-An applied assignment related to sleep-score analysis and the assessment of sleep quality.
 
 ---
 
@@ -52,14 +47,13 @@ An applied assignment related to sleep-score analysis and the assessment of slee
 
 ```text
 AI-Assignments/
-├── simple_reflex_agent/
-├── uninformed_search/
-├── informed_search/
-├── dijkstra/
-├── ac3/
+├── Assignment1/
+├── Assignment2/
+├── Assignment3/
+├── Assignment4/
 ├── assignment_5/
+├── dijkstra/
 ├── UGV/
-├── sleep_score/
 └── README.md
 ```
 
@@ -68,18 +62,18 @@ AI-Assignments/
 Clone the repository using the following commands:
 
 ```bash
-git clone https://github.com/TanmayKonjeti27/AI-Assignments.git
+git clone https://github.com/revanthkrishnasai00/AI-Assignments.git
 cd AI-Assignments
 ```
 
-Navigate to the respective assignment folder to access its implementation, documentation, and supporting files.
+Navigate to the respective assignment folder to access its implementation and supporting files.
 
 ## Key Concepts Covered
 
 - Intelligent Agents
 - Simple Reflex Agents
-- Uninformed Search Algorithms
-- Informed Search Algorithms
+- Uninformed Search
+- Informed Search
 - Heuristic Search
 - Shortest Path Algorithms
 - Constraint Satisfaction Problems
@@ -92,8 +86,7 @@ Navigate to the respective assignment folder to access its implementation, docum
 - **Course:** Artificial Intelligence
 - **Program:** M.Tech
 - **Institution:** Mahindra University
-- **Repository:** AI-Assignments
-- **GitHub:** [TanmayKonjeti27](https://github.com/TanmayKonjeti27)
+- **GitHub:** [revanthkrishnasai00](https://github.com/revanthkrishnasai00)
 
 ---
 
