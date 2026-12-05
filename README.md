@@ -72,7 +72,7 @@ AI-Assignments/
 
 ## Academic Information
 
-- **Course:** Artificial Intelligence
+- **Course:** Essentials of Artificial Intelligence
 - **Program:** M.Tech
 - **Institution:** Mahindra University
 
