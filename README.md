@@ -57,17 +57,6 @@ AI-Assignments/
 └── README.md
 ```
 
-## Getting Started
-
-Clone the repository using the following commands:
-
-```bash
-git clone https://github.com/revanthkrishnasai00/AI-Assignments.git
-cd AI-Assignments
-```
-
-Navigate to the respective assignment folder to access its implementation and supporting files.
-
 ## Key Concepts Covered
 
 - Intelligent Agents
@@ -86,7 +75,6 @@ Navigate to the respective assignment folder to access its implementation and su
 - **Course:** Artificial Intelligence
 - **Program:** M.Tech
 - **Institution:** Mahindra University
-- **GitHub:** [revanthkrishnasai00](https://github.com/revanthkrishnasai00)
 
 ---
 
