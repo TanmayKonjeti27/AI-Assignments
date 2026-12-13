@@ -45,7 +45,6 @@ Explores the application of Artificial Intelligence in unmanned ground vehicles 
 
 ## Repository Structure
 
-```text
 AI-Assignments/
 ├── Assignment1/
 ├── Assignment2/
@@ -54,8 +53,9 @@ AI-Assignments/
 ├── assignment_5/
 ├── dijkstra/
 ├── UGV/
+├── food_ontology/
+├── vacation_planner/
 └── README.md
-```
 
 ## Key Concepts Covered
 
