@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://example.org/vacation-food#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/vacation-food#hasCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/vacation-food#Food"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#VegBiryani">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/vacation-food#VegetableDish"/>
+    <rdfs:label>Veg Biryani</rdfs:label>
+    <hasCuisine>Indian</hasCuisine>
+    <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</hasPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#pairsWithWine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/vacation-food#Food"/>
+    <rdfs:range rdf:resource="http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#PaneerTikka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/vacation-food#VegetableDish"/>
+    <rdfs:label>Paneer Tikka</rdfs:label>
+    <hasCuisine>Indian</hasCuisine>
+    <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</hasPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine"/>
+    <rdfs:label>Vacation Food Ontology</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#VegetarianFood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/vacation-food#Food"/>
+    <owl:disjointWith rdf:resource="http://example.org/vacation-food#NonVegetarianFood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#ChocolateCake">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/vacation-food#Dessert"/>
+    <rdfs:label>Chocolate Cake</rdfs:label>
+    <hasCuisine>Continental</hasCuisine>
+    <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</hasPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#VegetableSalad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/vacation-food#VegetableDish"/>
+    <rdfs:label>Vegetable Salad</rdfs:label>
+    <hasCuisine>Continental</hasCuisine>
+    <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">180</hasPrice>
+    <pairsWithWine rdf:resource="http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine#BancroftChardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#MeatDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/vacation-food#NonVegetarianFood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#GrilledChicken">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/vacation-food#MeatDish"/>
+    <rdfs:label>Grilled Chicken</rdfs:label>
+    <hasCuisine>Continental</hasCuisine>
+    <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">350</hasPrice>
+    <pairsWithWine rdf:resource="http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine#SantaCruzMountainVineyardCabernetSauvignon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#NonVegetarianFood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/vacation-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#hasPrice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/vacation-food#Food"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#VegetableDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/vacation-food#VegetarianFood"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#Food">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/vacation-food#Dessert">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/vacation-food#Food"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,25 @@
+@prefix : <http://example.org/vacation-food#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix wine: <http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine#> .
+
+<http://example.org/vacation-food> a owl:Ontology ;
+    owl:imports <http://www.w3.org/TR/2004/REC-owl-guide-20040210/wine> ;
+    rdfs:label "Vacation Food Ontology" .
+
+:Food a owl:Class .
+:VegetarianFood a owl:Class ; rdfs:subClassOf :Food ; owl:disjointWith :NonVegetarianFood .
+:NonVegetarianFood a owl:Class ; rdfs:subClassOf :Food .
+:VegetableDish a owl:Class ; rdfs:subClassOf :VegetarianFood .
+:MeatDish a owl:Class ; rdfs:subClassOf :NonVegetarianFood .
+:Dessert a owl:Class ; rdfs:subClassOf :Food .
+:hasCuisine a owl:DatatypeProperty ; rdfs:domain :Food ; rdfs:range xsd:string .
+:hasPrice a owl:DatatypeProperty ; rdfs:domain :Food ; rdfs:range xsd:integer .
+:pairsWithWine a owl:ObjectProperty ; rdfs:domain :Food ; rdfs:range wine:Wine .
+
+:VegBiryani a owl:NamedIndividual, :VegetableDish ; rdfs:label "Veg Biryani" ; :hasCuisine "Indian" ; :hasPrice 250 .
+:PaneerTikka a owl:NamedIndividual, :VegetableDish ; rdfs:label "Paneer Tikka" ; :hasCuisine "Indian" ; :hasPrice 300 .
+:VegetableSalad a owl:NamedIndividual, :VegetableDish ; rdfs:label "Vegetable Salad" ; :hasCuisine "Continental" ; :hasPrice 180 ; :pairsWithWine wine:BancroftChardonnay .
+:GrilledChicken a owl:NamedIndividual, :MeatDish ; rdfs:label "Grilled Chicken" ; :hasCuisine "Continental" ; :hasPrice 350 ; :pairsWithWine wine:SantaCruzMountainVineyardCabernetSauvignon .
+:ChocolateCake a owl:NamedIndividual, :Dessert ; rdfs:label "Chocolate Cake" ; :hasCuisine "Continental" ; :hasPrice 200 .

@@ -1,0 +1,5 @@
+[
+ {"name":"Goa","interest":"beach","transport":{"Bus":1800,"Train":2200},"hotels":{"Budget Hotel":1200,"Resort":2800},"activities":[["Beach visit",0],["Sightseeing",500],["Local market",200]]},
+ {"name":"Ooty","interest":"nature","transport":{"Bus":1600,"Train and bus":2000},"hotels":{"Budget Cottage":1000,"Hill Resort":2500},"activities":[["Botanical garden",200],["Lake visit",400],["Tea garden",150]]},
+ {"name":"Jaipur","interest":"heritage","transport":{"Train":2400,"Bus":2600},"hotels":{"Budget Hotel":1100,"Heritage Hotel":3000},"activities":[["City Palace",500],["Amber Fort",300],["Local market",200]]}
+]
