@@ -54,7 +54,7 @@ Implements an AI-based vacation planning system that uses knowledge representati
 ---
 
 ## Repository Structure
-
+```
 AI-Assignments/
 ├── Assignment1/
 ├── Assignment2/
@@ -66,7 +66,7 @@ AI-Assignments/
 ├── food_ontology/
 ├── vacation_planner/
 └── README.md
-
+```
 ## Key Concepts Covered
 
 - Intelligent Agents
