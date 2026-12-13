@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This repository contains academic assignments and practical implementations related to Artificial Intelligence (AI), covering intelligent agents, search algorithms, constraint satisfaction, and autonomous systems.
+This repository contains academic assignments and practical implementations related to Artificial Intelligence (AI), covering intelligent agents, search algorithms, constraint satisfaction, ontologies, and autonomous systems.
 
 ## Assignment Overview
 
@@ -41,6 +41,16 @@ Contains additional coursework and practical exercises related to Artificial Int
 
 Explores the application of Artificial Intelligence in unmanned ground vehicles and autonomous systems.
 
+### 8. Food Ontology
+[View Assignment](./food_ontology/)
+
+Explores ontology development and knowledge representation for food-related concepts, including semantic relationships and ontology-based information retrieval.
+
+### 9. Vacation Planner
+[View Assignment](./vacation_planner/)
+
+Implements an AI-based vacation planning system that uses knowledge representation and ontology concepts to assist in selecting travel destinations based on user requirements.
+
 ---
 
 ## Repository Structure
@@ -67,6 +77,10 @@ AI-Assignments/
 - Shortest Path Algorithms
 - Constraint Satisfaction Problems
 - Arc Consistency
+- Ontology Development
+- Knowledge Representation
+- Semantic Relationships
+- AI-Based Vacation Planning
 - Autonomous Systems
 - Applied Artificial Intelligence
 
